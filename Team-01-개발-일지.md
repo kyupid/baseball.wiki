@@ -3,8 +3,8 @@
 ## 팀원
 |`BackEnd💻`|`iOS📱`|
 |---|---|
-|Kyu😽|Tree🤷‍♂️|
-|Aiden😸|Min🤠|
+|Kyu😽|Aiden🤷‍♂️|
+|Tree😸|Min🤠|
 
 ## 2021-05-03(월)
 

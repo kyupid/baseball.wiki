@@ -8,9 +8,9 @@
 
 ## 2021-05-03(월)
 
-### 🤖Back-End 
+## 🤖Back-End 
 
-**Discussed Issue**
+### **Discussed Issue**
 
 ## 🐭iOS
 - 게임 목록 화면 UI 

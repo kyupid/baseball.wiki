@@ -9,8 +9,12 @@
 ## 2021-05-03(월)
 
 ## 🤖Back-End 
+- Entity 구현
+- DB 설계 및 스키마 생성
 
 ### **Discussed Issue**
+- 테이블간 relationship에 대해서 추가 여부 논의
+
 
 ## 🐭iOS
 - 게임 목록 화면 UI 

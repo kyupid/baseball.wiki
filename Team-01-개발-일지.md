@@ -28,11 +28,13 @@
 ## 2021-05-06(목)
 
 ## 🤖Back-End 
-- Entity 구현
-- DB 설계 및 스키마 생성
+- DTO, Repository, Service, Controller 생성
+- Game Entity에서 @Embedded 사용 & 그 외 enum
+- 또 뭐 있나?
 
 ### **Discussed Issue**
-- 테이블간 relationship에 대해서 추가 여부 논의
+- DTO에 대해서 생각을 나눔
+- 깃헙 이슈에 대한거
 
 
 ## 🐭iOS

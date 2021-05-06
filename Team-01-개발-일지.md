@@ -54,3 +54,17 @@
 - 상세 스코어 화면에서 StackView 사용 여부 논의
 - 네트워크 시 Combine 사용 여부 논의 및 네트워크 DTO, Entity 구조 논의
 ----
+
+## 2021-05-07(금)
+
+## 🤖Back-End 
+-
+
+### **Discussed Issue**
+- 
+
+## 🐭iOS
+- 
+
+### **Discussed Issue**
+- 

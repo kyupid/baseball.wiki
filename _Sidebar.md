@@ -7,4 +7,4 @@
 
 * [개발 일지](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
   - [2021-05-03](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#2021-05-03%EC%9B%94)
-  - [2021-05-06]()
+  - [2021-05-06](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#2021-05-06%EB%AA%A9)

@@ -85,7 +85,7 @@
 
 ## 🤖Back-End 
 ### Kyu
-- 8080포트로 일단 배포완료
+- 8080포트로 일단 배포완료 / 배포요구사항 월욜아침에 하도록 하겠음
 - [discuss 하고싶은 사항](https://github.com/kyu-kim-kr/baseball/issues/16)
 - [코드 업데이트 되어야할 사항](https://github.com/kyu-kim-kr/baseball/issues/15)
 

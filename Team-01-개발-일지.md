@@ -67,10 +67,12 @@
 ## 2021-05-07(금)
 
 ## 🤖Back-End 
--
+- Mock API 배포를 위한 열렬한 투지 but failed
+- 내일 중으로 될듯..(?)
 
 ### **Discussed Issue**
-- 
+이슈1 - Mock API 로직없이 껍데기만 만들기로
+이슈2 - iOS와 같이 README 어덯게 작성할지. iOS팀이 다했지만~!
 
 ## 🐭iOS
 - 

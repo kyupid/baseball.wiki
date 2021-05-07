@@ -8,6 +8,7 @@
 
 * [개발 일지](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
   - [2021-05-03(Mon)](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#2021-05-03%EC%9B%94)
-  - [2021-05-06(Thu)](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#2021-05-06%EB%AA%A9)
+  - [2021-05-05(Wed](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#2021-05-05%EC%88%98)
+  - [2021-05-06(Thur)](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#2021-05-06%EB%AA%A9)
   - [2021-05-07(Fri)](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#2021-05-07%EA%B8%88)
   - [2021-05-08(Sat)](https://github.com/kyu-kim-kr/baseball/wiki/Team-01-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80#2021-05-08%ED%86%A0)

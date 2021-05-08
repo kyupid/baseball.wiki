@@ -67,7 +67,8 @@
 ## 2021-05-07(금)
 
 ## 🤖Back-End 
-- Mock API 배포를 위한 열렬한 투지 but failed
+- Mock API 배포를 위한 열렬한 투지 성공했으나 새벽2시반!!!😱😱
+- 대신 MOCK이 아닌 API로 성공(?)
 - 내일 중으로 될듯..(?)
 
 ### **Discussed Issue**

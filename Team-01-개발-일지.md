@@ -98,3 +98,17 @@
 
 ### **Discussed Issue**
 - 
+
+---
+## 2021-05-10(월)
+
+## 🤖Back-End 
+- 서로 같은 코드인데 런타임 에러 발생 해결 (대소문자 문제) w/ Dr. Pyro, Dr. Robin
+- 그에 따른 문제 접근 방법 & 파이로가 소개해준 웹 디비 도구 (mysql, oracle 등 간단히 접속 가능) & [docker 셋팅](https://github.com/ghojeong/baseball/tree/be/be)
+- SBO/Player 에 따른 로직 처리 (연관 PR/Issue: [#17](https://github.com/kyu-kim-kr/baseball/pull/17) [#19](https://github.com/kyu-kim-kr/baseball/issues/19)
+
+## 🐭iOS
+- 
+
+### **Discussed Issue**
+- 

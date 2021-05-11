@@ -112,3 +112,19 @@
 
 ### **Discussed Issue**
 - 
+
+---
+## 2021-05-11(화)
+
+## 🤖Back-End 
+- [iOS 요청사항 (게임 List)](https://github.com/kyu-kim-kr/baseball/issues/18)
+- [[kyu/ballcount] BallCount 생성 못하는 문제 해결](https://github.com/kyu-kim-kr/baseball/issues/21)
+- [[kyu/ballcount] Sbo 랜덤으로 가져오기](https://github.com/kyu-kim-kr/baseball/issues/22)
+- [API 중간 현황](https://github.com/kyu-kim-kr/baseball/issues/26)
+- [Sbo 응답 문제 해결중 by Tree](https://github.com/kyu-kim-kr/baseball/issues/27)
+
+## 🐭iOS
+- 
+
+### **Discussed Issue**
+- 

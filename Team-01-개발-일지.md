@@ -129,3 +129,21 @@
 
 ### **Discussed Issue**
 - 
+---
+## 2021-05-12(수)
+
+## 🤖Back-End 
+- 모든 API 완료
+  * [점수, 초/말 문제](https://github.com/kyu-kim-kr/baseball/issues/29)
+  * [Sbo 응답 문제 해결](https://github.com/kyu-kim-kr/baseball/issues/27)
+  * 기타 여러가지 문제들 해결
+![2021-05-13_07-56-42](https://user-images.githubusercontent.com/59721293/118036556-d09d6200-b3c0-11eb-910e-8c90f6d9497f.jpg)
+![2021-05-13_07-57-26](https://user-images.githubusercontent.com/59721293/118036594-deeb7e00-b3c0-11eb-9b18-335ab2e47891.jpg)
+
+- [요구사항에 따른 서버 배포 완료](https://github.com/kyu-kim-kr/baseball/issues/10)
+
+## 🐭iOS
+- 
+
+### **Discussed Issue**
+- 

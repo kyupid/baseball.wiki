@@ -155,11 +155,11 @@
 - 트리와의 즐거운 톡톡
 - 선수 데이터 삽입
 
-![](https://images.velog.io/images/kyukim/post/afa9fd92-c9b6-4b56-8434-7c4a10dc9b1d/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202021-05-13%20%EC%98%A4%ED%9B%84%202.34.20.png)
+<img src="https://images.velog.io/images/kyukim/post/afa9fd92-c9b6-4b56-8434-7c4a10dc9b1d/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202021-05-13%20%EC%98%A4%ED%9B%84%202.34.20.png" width=500>
 
-![](https://images.velog.io/images/kyukim/post/0fe66a76-dfda-4c99-845a-b25c3ad54b3c/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202021-05-13%20%EC%98%A4%ED%9B%84%202.54.38.png)
+<img src="https://images.velog.io/images/kyukim/post/0fe66a76-dfda-4c99-845a-b25c3ad54b3c/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202021-05-13%20%EC%98%A4%ED%9B%84%202.54.38.png" width=500>
 
-![](https://images.velog.io/images/kyukim/post/db3c2e8a-4984-45e8-9d01-74f867302d76/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202021-05-13%20%EC%98%A4%ED%9B%84%202.54.48.png)
+<img src="https://images.velog.io/images/kyukim/post/db3c2e8a-4984-45e8-9d01-74f867302d76/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202021-05-13%20%EC%98%A4%ED%9B%84%202.54.48.png" width=500>
 
 ## 🐭iOS
 - 

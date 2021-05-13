@@ -147,3 +147,15 @@
 
 ### **Discussed Issue**
 - 
+
+---
+## 2021-05-13(목)
+
+## 🤖Back-End 
+- 
+
+## 🐭iOS
+- 
+
+### **Discussed Issue**
+- 

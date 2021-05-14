@@ -8,9 +8,10 @@
 
 ---
 
-- [클래스 속성 초안](https://github.com/kyu-kim-kr/baseball/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%86%8D%EC%84%B1-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)
-- [클래스 속성 완성본]()
-- [배포 상태](https://github.com/kyu-kim-kr/baseball/wiki/%EB%B0%B0%ED%8F%AC-%EA%B5%AC%EC%A1%B0)
+* 구조
+  - [클래스 속성 초안](https://github.com/kyu-kim-kr/baseball/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%86%8D%EC%84%B1-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)
+  - [클래스 속성 완성본]()
+  - [배포 상태](https://github.com/kyu-kim-kr/baseball/wiki/%EB%B0%B0%ED%8F%AC-%EA%B5%AC%EC%A1%B0)
 
 ---
 
